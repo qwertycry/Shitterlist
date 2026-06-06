@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "shittermod",
+  "icon": "assets/shittermod/icon.png",
+  "version": "${version}",
+  "name": "ShitterMod",
+  "description": "Party Finder auto-kick mod for Hypixel Skyblock. Made by qwertycry",
+  "authors": ["qwertycry"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "com.shittermod.ShitterMod"
+      }
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": ">=1.21.11",
+    "fabric-language-kotlin": ">=1.13.0+kotlin.2.0.0"
+  }
+}
